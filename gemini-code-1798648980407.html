@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura ÉIRE | ÉIRE RT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        eire: {
+                            black: '#0b0f0e',
+                            surface: '#111715',
+                            card: '#161e1b',
+                            border: '#22302b',
+                            emerald: '#10b981',
+                            emeraldDark: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-eire-black text-white font-sans antialiased selection:bg-eire-emerald selection:text-eire-black overflow-x-hidden flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-eire-black/90 backdrop-blur-md border-b border-eire-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="index.html#inicio" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-white p-1 border border-eire-emerald/40 flex items-center justify-center group-hover:border-eire-emerald transition-colors overflow-hidden">
+                    <img src="Gemini_Generated_Image_tmelxbtmelxbtmel.jpg" alt="Logo ÉIRE RT" class="w-full h-full object-contain">
+                </div>
+                <div class="flex flex-col leading-none">
+                    <span class="font-display font-black text-lg tracking-wider text-white">ÉIRE <span class="text-eire-emerald">RT</span></span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gray-400">Running Team</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="index.html#quienes-somos" class="hover:text-eire-emerald transition-colors">Quiénes Somos</a>
+                <a href="index.html#sedes" class="hover:text-eire-emerald transition-colors">Sedes</a>
+                <a href="planes.html" class="hover:text-eire-emerald transition-colors">Planes</a>
+                <a href="index.html#galeria" class="hover:text-eire-emerald transition-colors">Galería</a>
+                <a href="index.html#beneficios" class="hover:text-eire-emerald transition-colors">Beneficios</a>
+                <a href="index.html#eventos" class="hover:text-eire-emerald transition-colors">Eventos</a>
+                <a href="cultura.html" class="text-eire-emerald font-semibold transition-colors">Cultura ÉIRE</a>
+                <a href="index.html#sponsors" class="hover:text-eire-emerald transition-colors">Sponsors</a>
+                <a href="index.html#sumate" class="px-4 py-2 rounded-xl bg-eire-emerald hover:bg-eire-emeraldDark text-eire-black font-semibold transition-all">Sumate</a>
+            </nav>
+
+            <a href="index.html" class="md:hidden px-3 py-1.5 rounded-lg bg-eire-surface border border-eire-border text-xs font-semibold text-gray-300 hover:text-eire-emerald">
+                ← Inicio
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección Cultura ÉIRE -->
+    <main class="flex-1 pt-28 pb-20 sm:pt-36 sm:pb-28 bg-eire-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-eire-emerald font-semibold text-xs uppercase tracking-[0.2em]">Estilo ÉIRE · Blog & Logros</span>
+                <h1 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">Cultura ÉIRE</h1>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Consejos de entrenamiento, crónicas de carreras y la mística del tercer tiempo con mates.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Nota 1 -->
+                <article class="bg-eire-surface rounded-2xl border border-eire-border hover:border-eire-emerald/50 overflow-hidden flex flex-col transition-all">
+                    <div class="p-6 flex flex-col flex-1">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-eire-emerald">Consejo del Coach</span>
+                        <h2 class="font-display font-bold text-lg text-white mt-2 leading-snug">
+                            Zapatillas con placa de carbono: ¿conviene usarlas si recién empezás?
+                        </h2>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed flex-1">
+                            Por qué una zapatilla neutra de entrenamiento diario suele ser la mejor inversión para cuidar tus piernas y ganar constancia.
+                        </p>
+                        <button type="button"
+                                class="article-open-btn mt-5 text-left text-sm font-semibold text-eire-emerald hover:underline inline-flex items-center gap-1"
+                                data-category="Consejo del Coach"
+                                data-title="Zapatillas con placa de carbono: ¿conviene usarlas si recién empezás?"
+                                data-content="Cuando arrancás a correr, el objetivo principal es adaptar tus músculos, tendones y articulaciones al impacto. Las zapatillas con placa de carbono están diseñadas para correr a ritmos muy altos en competencia y suelen ser más inestables. Para tus primeros meses (y la mayoría de tus fondos), un modelo neutro con buena amortiguación te va a dar más seguridad, durabilidad y comodidad.">
+                            Leer más →
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Nota 2 -->
+                <article class="bg-eire-surface rounded-2xl border border-eire-border hover:border-eire-emerald/50 overflow-hidden flex flex-col transition-all">
+                    <div class="p-6 flex flex-col flex-1">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-eire-emerald">Comunidad & Logros</span>
+                        <h2 class="font-display font-bold text-lg text-white mt-2 leading-snug">
+                            El valor del tercer tiempo: correr juntos y cerrar con mates
+                        </h2>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed flex-1">
+                            En ÉIRE RT el entrenamiento no termina cuando frenás el reloj. La charla post-pasadas es lo que convierte un grupo en un equipo.
+                        </p>
+                        <button type="button"
+                                class="article-open-btn mt-5 text-left text-sm font-semibold text-eire-emerald hover:underline inline-flex items-center gap-1"
+                                data-category="Comunidad & Logros"
+                                data-title="El valor del tercer tiempo: correr juntos y cerrar con mates"
+                                data-content="Hay días en que cuesta salir de casa por el frío o el cansancio. Ahí es cuando el grupo hace la diferencia. Quedarse diez minutos después de elongar para tomar unos mates, celebrar los parches nuevos y compartir cómo se sintió cada uno en la sesión construye una constancia que ningún plan en solitario iguala.">
+                            Leer más →
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Nota 3 -->
+                <article class="bg-eire-surface rounded-2xl border border-eire-border hover:border-eire-emerald/50 overflow-hidden flex flex-col transition-all">
+                    <div class="p-6 flex flex-col flex-1">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-eire-emerald">Trail Running</span>
+                        <h2 class="font-display font-bold text-lg text-white mt-2 leading-snug">
+                            Cómo preparar tu primera carrera de montaña desde el llano
+                        </h2>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed flex-1">
+                            Vivir en CABA no te impide debutar en trail. Fuerza específica, técnica y estrategia de carrera son las claves.
+                        </p>
+                        <button type="button"
+                                class="article-open-btn mt-5 text-left text-sm font-semibold text-eire-emerald hover:underline inline-flex items-center gap-1"
+                                data-category="Trail Running"
+                                data-title="Cómo preparar tu primera carrera de montaña desde el llano"
+                                data-content="No hace falta tener montañas en la puerta de casa para entrenar trail. Combinando sesiones de fuerza de piernas (cuádriceps, glúteos y gemelos), trabajo de estabilidad de tobillo, cuestas cortas y una buena planificación de fondos progresivos, podés llegar súper preparado para disfrutar tu primer desnivel sin sufrir en las bajadas.">
+                            Leer más →
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-eire-black border-t border-eire-border py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2.5">
+                <span class="font-display font-black text-lg tracking-wider text-white">ÉIRE <span class="text-eire-emerald">RT</span></span>
+                <span class="text-gray-500 text-sm">• Éire Running Team</span>
+            </div>
+            <p class="text-xs text-gray-400">
+                WhatsApp: <a href="https://wa.me/5491173668497" target="_blank" rel="noopener noreferrer" class="text-eire-emerald hover:underline">11 7366-8497</a> ·
+                Mail: <a href="mailto:lucasnicolasaguiar@gmail.com" class="text-eire-emerald hover:underline">lucasnicolasaguiar@gmail.com</a> ·
+                Instagram: <a href="https://www.instagram.com/eirerunningteam/" target="_blank" rel="noopener noreferrer" class="text-eire-emerald hover:underline">@eirerunningteam</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Modal para leer notas de Cultura ÉIRE -->
+    <div id="article-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="relative bg-eire-surface border border-eire-emerald/50 rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl">
+            <button id="article-modal-close" type="button" aria-label="Cerrar nota"
+                    class="absolute top-4 right-4 w-9 h-9 rounded-full bg-eire-black border border-eire-border text-gray-300 hover:text-eire-emerald hover:border-eire-emerald flex items-center justify-center text-xl leading-none">
+                &times;
+            </button>
+            <span id="article-modal-category" class="text-[11px] font-bold uppercase tracking-wider text-eire-emerald"></span>
+            <h3 id="article-modal-title" class="font-display font-bold text-2xl text-white mt-2 pr-8"></h3>
+            <p id="article-modal-content" class="text-gray-300 text-sm sm:text-base mt-4 leading-relaxed"></p>
+            <div class="mt-6 pt-4 border-t border-eire-border flex justify-end">
+                <a href="index.html#sumate" class="px-5 py-2.5 rounded-xl bg-eire-emerald hover:bg-eire-emeraldDark text-eire-black font-bold text-xs sm:text-sm transition-all">
+                    Entrenar con ÉIRE RT
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const modal = document.getElementById('article-modal');
+            const closeBtn = document.getElementById('article-modal-close');
+            const catEl = document.getElementById('article-modal-category');
+            const titleEl = document.getElementById('article-modal-title');
+            const contentEl = document.getElementById('article-modal-content');
+
+            document.querySelectorAll('.article-open-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    catEl.textContent = btn.dataset.category;
+                    titleEl.textContent = btn.dataset.title;
+                    contentEl.textContent = btn.dataset.content;
+                    modal.classList.remove('hidden');
+                });
+            });
+
+            const closeModal = () => modal.classList.add('hidden');
+            closeBtn.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+        })();
+    </script>
+</body>
+</html>
