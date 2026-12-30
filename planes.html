@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planes | ÉIRE RT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        eire: {
+                            black: '#0b0f0e',
+                            surface: '#111715',
+                            card: '#161e1b',
+                            border: '#22302b',
+                            emerald: '#10b981',
+                            emeraldDark: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-eire-black text-white font-sans antialiased selection:bg-eire-emerald selection:text-eire-black overflow-x-hidden flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-eire-black/90 backdrop-blur-md border-b border-eire-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="index.html#inicio" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-white p-1 border border-eire-emerald/40 flex items-center justify-center group-hover:border-eire-emerald transition-colors overflow-hidden">
+                    <img src="Gemini_Generated_Image_tmelxbtmelxbtmel.jpg" alt="Logo ÉIRE RT" class="w-full h-full object-contain">
+                </div>
+                <div class="flex flex-col leading-none">
+                    <span class="font-display font-black text-lg tracking-wider text-white">ÉIRE <span class="text-eire-emerald">RT</span></span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gray-400">Running Team</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="index.html#quienes-somos" class="hover:text-eire-emerald transition-colors">Quiénes Somos</a>
+                <a href="index.html#sedes" class="hover:text-eire-emerald transition-colors">Sedes</a>
+                <a href="planes.html" class="text-eire-emerald font-semibold transition-colors">Planes</a>
+                <a href="index.html#galeria" class="hover:text-eire-emerald transition-colors">Galería</a>
+                <a href="index.html#beneficios" class="hover:text-eire-emerald transition-colors">Beneficios</a>
+                <a href="index.html#eventos" class="hover:text-eire-emerald transition-colors">Eventos</a>
+                <a href="cultura.html" class="hover:text-eire-emerald transition-colors">Cultura ÉIRE</a>
+                <a href="index.html#sponsors" class="hover:text-eire-emerald transition-colors">Sponsors</a>
+                <a href="index.html#sumate" class="px-4 py-2 rounded-xl bg-eire-emerald hover:bg-eire-emeraldDark text-eire-black font-semibold transition-all">Sumate</a>
+            </nav>
+
+            <a href="index.html" class="md:hidden px-3 py-1.5 rounded-lg bg-eire-surface border border-eire-border text-xs font-semibold text-gray-300 hover:text-eire-emerald">
+                ← Inicio
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección Planes -->
+    <main class="flex-1 pt-28 pb-20 sm:pt-36 sm:pb-28 bg-eire-surface">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-eire-emerald font-semibold text-xs uppercase tracking-[0.2em]">Entrená con Nosotros</span>
+                <h1 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">Planes</h1>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Un plan 100% personalizado. Desde nivel inicial hasta avanzados, en calle o trail de montaña.
+                </p>
+
+                <div class="mt-5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-eire-emerald/15 border border-eire-emerald/50 text-eire-emerald text-xs font-bold uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-eire-emerald animate-pulse"></span>
+                    Cupo Fundadores · Primeros 10 lugares
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                <!-- Plan Presencial -->
+                <div class="bg-eire-card rounded-3xl border-2 border-eire-emerald/60 p-7 sm:p-9 flex flex-col justify-between emerald-glow">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-eire-emerald text-eire-black text-xs font-extrabold uppercase tracking-wider">
+                            Más Elegido
+                        </span>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mt-4">Presencial</h2>
+                        <p class="text-gray-400 text-sm mt-1">Puerto Madero & Villa Urquiza</p>
+
+                        <div class="mt-6 pb-6 border-b border-eire-border flex items-baseline gap-2">
+                            <span class="font-display font-black text-4xl text-white">$ Consultá</span>
+                            <span class="text-gray-400 text-sm">/ mes</span>
+                        </div>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-200">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Plan individual mensual (calle y trail)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Entrenamientos grupales y fondos en sede</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Acceso al <strong class="text-white">Pasaporte de Carreras</strong> (mes gratis a las 10)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Parches coleccionables por logros y constancia</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Descuentos por antigüedad y por traer amigos</span>
+                            </li>
+                        </ul>
+                        <p class="text-[11px] text-gray-500 mt-5">* Indumentaria oficial disponible aparte.</p>
+                    </div>
+
+                    <a href="https://wa.me/5491173668497?text=Hola!%20Quiero%20info%20sobre%20el%20Plan%20Presencial%20de%20%C3%89IRE%20RT."
+                       target="_blank" rel="noopener noreferrer"
+                       class="mt-7 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-eire-emerald hover:bg-eire-emeraldDark text-eire-black font-bold text-sm sm:text-base transition-all">
+                        Consultar Plan Presencial
+                    </a>
+                </div>
+
+                <!-- Plan A Distancia -->
+                <div class="bg-eire-card rounded-3xl border border-eire-border hover:border-eire-emerald/50 p-7 sm:p-9 flex flex-col justify-between transition-all">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-eire-surface border border-eire-emerald/40 text-eire-emerald text-xs font-bold uppercase tracking-wider">
+                            Todo el País
+                        </span>
+                        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mt-4">A Distancia</h2>
+                        <p class="text-gray-400 text-sm mt-1">Online · Calle y Trail de Montaña</p>
+
+                        <div class="mt-6 pb-6 border-b border-eire-border flex items-baseline gap-2">
+                            <span class="font-display font-black text-4xl text-white">$ Consultá</span>
+                            <span class="text-gray-400 text-sm">/ mes</span>
+                        </div>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-200">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Planificación individual mensual adaptada a tus horarios</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Feedback y ajustes semanales directo con Coach Nico</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Preparación específica de desnivel, fuerza y bastones</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-eire-emerald shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                <span>Comunidad, Pasaporte de Carreras y parches por logros</span>
+                            </li>
+                        </ul>
+                        <p class="text-[11px] text-gray-500 mt-5">* Indumentaria oficial disponible aparte.</p>
+                    </div>
+
+                    <a href="https://wa.me/5491173668497?text=Hola!%20Quiero%20info%20sobre%20el%20Plan%20A%20Distancia%20de%20%C3%89IRE%20RT."
+                       target="_blank" rel="noopener noreferrer"
+                       class="mt-7 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-eire-black hover:bg-eire-emerald hover:text-eire-black border border-eire-emerald/50 text-eire-emerald font-bold text-sm sm:text-base transition-all">
+                        Consultar Plan Online
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-eire-black border-t border-eire-border py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2.5">
+                <span class="font-display font-black text-lg tracking-wider text-white">ÉIRE <span class="text-eire-emerald">RT</span></span>
+                <span class="text-gray-500 text-sm">• Éire Running Team</span>
+            </div>
+            <p class="text-xs text-gray-400">
+                WhatsApp: <a href="https://wa.me/5491173668497" target="_blank" rel="noopener noreferrer" class="text-eire-emerald hover:underline">11 7366-8497</a> ·
+                Mail: <a href="mailto:lucasnicolasaguiar@gmail.com" class="text-eire-emerald hover:underline">lucasnicolasaguiar@gmail.com</a> ·
+                Instagram: <a href="https://www.instagram.com/eirerunningteam/" target="_blank" rel="noopener noreferrer" class="text-eire-emerald hover:underline">@eirerunningteam</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
