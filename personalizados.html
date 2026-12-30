@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizados | ÉIRE RT</title>
+    <link rel="icon" type="image/png" href="logo-eire.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        eire: {
+                            black: '#0b0f0e',
+                            surface: '#111715',
+                            card: '#161e1b',
+                            border: '#22302b',
+                            emerald: '#10b981',
+                            emeraldDark: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-eire-black text-white font-sans antialiased selection:bg-eire-emerald selection:text-eire-black overflow-x-hidden flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-eire-black/90 backdrop-blur-md border-b border-eire-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="index.html#inicio" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-eire-surface p-1 border border-eire-emerald/40 flex items-center justify-center group-hover:border-eire-emerald transition-colors overflow-hidden">
+                    <img src="logo-eire.png" alt="Logo ÉIRE RT" class="w-full h-full object-contain">
+                </div>
+                <div class="flex flex-col leading-none">
+                    <span class="font-display font-black text-lg tracking-wider text-white">ÉIRE <span class="text-eire-emerald">RT</span></span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-gray-400">Running Team</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
+                <a href="index.html#quienes-somos" class="hover:text-eire-emerald transition-colors">Quiénes Somos</a>
+                <a href="index.html#sedes" class="hover:text-eire-emerald transition-colors">Sedes</a>
+                <a href="planes.html" class="hover:text-eire-emerald transition-colors">Planes</a>
+                <a href="personalizados.html" class="text-eire-emerald font-semibold transition-colors">Personalizados</a>
+                <a href="index.html#beneficios" class="hover:text-eire-emerald transition-colors">Beneficios</a>
+                <a href="cultura.html" class="hover:text-eire-emerald transition-colors">Cultura ÉIRE</a>
+                <a href="index.html#sumate" class="px-4 py-2 rounded-xl bg-eire-emerald hover:bg-eire-emeraldDark text-eire-black font-semibold transition-all">Sumate</a>
+            </nav>
+
+            <a href="index.html" class="md:hidden px-3 py-1.5 rounded-lg bg-eire-surface border border-eire-border text-xs font-semibold text-gray-300 hover:text-eire-emerald">
+                ← Inicio
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección Personalizados -->
+    <main class="flex-1 pt-28 pb-20 sm:pt-36 sm:pb-28 bg-eire-surface">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-eire-emerald font-semibold text-xs uppercase tracking-[0.2em]">Entrenamiento 1 a 1</span>
+                <h1 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">Personalizados</h1>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Entrenamientos diseñados 100% a tu medida, tus horarios y tus objetivos. Presencial en CABA / Zona Norte o modalidad online.
+                </p>
+            </div>
+
+            <!-- 3 Ejes de Trabajo -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <!-- Card 1 -->
+                <div class="bg-eire-card rounded-3xl border border-eire-border hover:border-eire-emerald/50 p-7 flex flex-col justify-between transition-all">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-eire-emerald/15 text-eire-emerald border border-eire-emerald/30 flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h2l2-4 4 12 4-8 2 4h4"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-eire-emerald">Fuerza & Salud</span>
+                        <h2 class="font-display font-bold text-xl text-white mt-1">Musculación & Gimnasio</h2>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Rutinas personalizadas de fuerza e hipertrofia para ganar tono muscular, mejorar tu postura y potenciar tu rendimiento diario con seguimiento progresivo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-eire-card rounded-3xl border-2 border-eire-emerald/60 p-7 flex flex-col justify-between emerald-glow">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-eire-emerald/20 text-eire-emerald border border-eire-emerald/40 flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-eire-emerald">Complemento Ideal</span>
+                        <h2 class="font-display font-bold text-xl text-white mt-1">Fuerza para Corredores</h2>
+                        <p class="text-gray-300 text-sm mt-3 leading-relaxed">
+                            Trabajo específico de core, glúteos, isquiotibiales, estabilidad de tobillo y potencia para correr más rápido, subir con más fuerza en trail y prevenir lesiones.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-eire-card rounded-3xl border border-eire-border hover:border-eire-emerald/50 p-7 flex flex-col justify-between transition-all">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-eire-emerald/15 text-eire-emerald border border-eire-emerald/30 flex items-center justify-center mb-5">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-eire-emerald">1 a 1 · Adaptado</span>
+                        <h2 class="font-display font-bold text-xl text-white mt-1">Planes a Tu Medida</h2>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Sesiones enfocadas en tus objetivos puntuales: empezar a moverte desde cero, recuperar movilidad, preparar exámenes físicos o mejorar tu condición general.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Banner CTA -->
+            <div class="bg-gradient-to-r from-eire-emerald/15 via-eire-card to-eire-card rounded-3xl border border-eire-emerald/50 p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                <div>
+                    <h3 class="font-display font-bold text-2xl text-white">¿Querés armar tu entrenamiento personalizado?</h3>
+                    <p class="text-gray-300 text-sm sm:text-base mt-2 max-w-xl">
+                        Escribime y diseñamos una planificación a tu medida, sea presencial u online.
+                    </p>
+                </div>
+                <a href="https://wa.me/5491173668497?text=Hola%20Nico!%20Quiero%20consultar%20por%20entrenamientos%20personalizados."
+                   target="_blank" rel="noopener noreferrer"
+                   class="shrink-0 px-7 py-3.5 rounded-xl bg-eire-emerald hover:bg-eire-emeraldDark text-eire-black font-bold text-sm sm:text-base transition-all emerald-glow">
+                    Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-eire-black border-t border-eire-border py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2.5">
+                <span class="font-display font-black text-lg tracking-wider text-white">ÉIRE <span class="text-eire-emerald">RT</span></span>
+                <span class="text-gray-500 text-sm">• Éire Running Team</span>
+            </div>
+            <p class="text-xs text-gray-400">
+                WhatsApp: <a href="https://wa.me/5491173668497" target="_blank" rel="noopener noreferrer" class="text-eire-emerald hover:underline">11 7366-8497</a> ·
+                Mail: <a href="mailto:lucasnicolasaguiar@gmail.com" class="text-eire-emerald hover:underline">lucasnicolasaguiar@gmail.com</a> ·
+                Instagram: <a href="https://www.instagram.com/eirerunningteam/" target="_blank" rel="noopener noreferrer" class="text-eire-emerald hover:underline">@eirerunningteam</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
