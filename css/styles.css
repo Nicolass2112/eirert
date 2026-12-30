@@ -1,0 +1,16 @@
+/* Estilos personalizados ÉIRE RT */
+.emerald-glow {
+    box-shadow: 0 0 28px rgba(16, 185, 129, 0.2);
+}
+
+.stamp-active {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    border-color: #10b981;
+    color: #0b0f0e;
+    transform: scale(1.04);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.35);
+}
+
+#passport-progress-bar {
+    transition: width 0.25s ease-out;
+}
