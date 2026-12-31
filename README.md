@@ -10,6 +10,7 @@ Este paquete contiene la página web completa de **ÉIRE RT (Éire Running Team)
 ├── js/
 │   └── main.js         # Interactividad (menú, galería, pasaporte, WhatsApp y mail)
 └── README.md           # Esta guía
+cultura, empresas, personalizados y planes estas con hipervinculos
 ```
 
 ## Importante: Imágenes que tenés que subir junto con estos archivos
@@ -21,9 +22,3 @@ Para que se vean todas las fotos y logos, subí en la **misma carpeta raíz** (a
 5. `IMG_7313.jpg` — Tercer tiempo y almuerzo del equipo
 6. `image_7ae823.png` — Logo de IPCI (Sponsor)
 
-## Cómo subirla a GitHub Pages
-1. Entrá a GitHub y creá un repositorio nuevo (por ejemplo, `eire-rt`).
-2. Subí todos los archivos de este ZIP (`index.html`, la carpeta `css/`, la carpeta `js/`) y las 6 imágenes mencionadas arriba.
-3. Andá a **Settings → Pages**.
-4. En **Branch**, elegí `main` y `/ (root)` y hacé clic en **Save**.
-5. En unos segundos GitHub te va a dar tu link público.
